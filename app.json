@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "GreenRecycle",
+    "slug": "green-recycle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+
+    "splash": {
+      "backgroundColor": "#0ea5e9",
+      "resizeMode": "cover",
+      "image": "./assets/splash.png"
+    },
+
+    "assetBundlePatterns": ["**/*"],
+
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Ứng dụng cần truy cập thư viện ảnh để gửi hình trong cuộc trò chuyện.",
+        "NSMicrophoneUsageDescription": "Ứng dụng cần quyền micro để ghi âm tin nhắn thoại.",
+        "NSCameraUsageDescription": "Ứng dụng cần quyền camera để quét mã và chụp ảnh.",
+        "NSLocationWhenInUseUsageDescription": "Ứng dụng cần vị trí của bạn để hiển thị bản đồ các điểm tái chế gần đây."
+      },
+      "splash": {
+        "image": "./assets/splash.png",
+        "backgroundColor": "#0ea5e9",
+        "resizeMode": "cover"
+      }
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "splash": {
+        "image": "./assets/splash.png",
+        "backgroundColor": "#0ea5e9",
+        "resizeMode": "cover"
+      }
+    },
+
+    "plugins": [
+      "expo-image-picker",
+      "expo-av",
+      "expo-camera"
+    ],
+
+    "web": { "bundler": "metro" },
+
+    "extra": {
+      "GEMINI_API_KEY": "AIzaSyAAVvFwe6izx970GwSOzJVNU1BMvLBLfgI",
+      "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "YOUR_GOOGLE_MAPS_JS_API_KEY"
+    }
+  }
+}
