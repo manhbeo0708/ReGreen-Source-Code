@@ -57,8 +57,10 @@
     "web": { "bundler": "metro" },
 
     "extra": {
-      "GEMINI_API_KEY": "AIzaSyAAVvFwe6izx970GwSOzJVNU1BMvLBLfgI",
-      "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "YOUR_GOOGLE_MAPS_JS_API_KEY"
+      "GEMINI_API_KEY": "",
+      "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": ""
     }
   }
 }
+
+// you can get API key AI from ANY source you know and fill in "".
